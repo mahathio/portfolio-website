@@ -1,0 +1,21 @@
+site_name : Mahathi
+
+site_url : https://mahathio.github.io/portfolio-website/
+
+repo_url : https://github.com/mahathio/portfolio-website
+
+repo_name : mahathio/portfolio-website
+
+theme :
+  name : material
+  palette :
+    0 :
+      scheme : default
+      toggle :
+        icon : material/brightness-7
+        name : Switch to dark mode
+    1 :
+      scheme : slate
+      toggle :
+      icon : material/brightness-4
+      name : Switch to light mode
