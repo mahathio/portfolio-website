@@ -1,0 +1,22 @@
+site_name: Mahathi's First Portfolio
+site_url: https://mahathio.github.io/portfolio-website/
+repo_url: https://github.com/mahathio/portfolio-website
+repo_name: mahathio/portfolio-website
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Links: links.md
+  - About: about.md
