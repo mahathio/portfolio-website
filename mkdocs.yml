@@ -1,10 +1,11 @@
 site_name: Mahathi's First Portfolio
 site_url: https://mahathio.github.io/portfolio-website/
-repo_url: https://github.com/mahathio/portfolio-website
-repo_name: mahathio/portfolio-website
+# repo_url: https://github.com/mahathio/portfolio-website
+# repo_name: mahathio/portfolio-website
 
-theme:
-  name: material
+theme: 
+  name: dracula
+  favicon: assets/favicon.ico
   language: en
   palette:
     - scheme: default
